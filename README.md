@@ -20,3 +20,4 @@ Put your JPG/WebP thumbnails in assets and change the thumbnail path, e.g. `asse
 
 ## Before publishing
 Replace every sample field, test each video with embedding allowed, verify the site on a phone and desktop, verify email and résumé links. Keep only authorised public-facing assets in the repository. No GitHub account or deployment is required for local testing.
+Portfolio deployment refresh
